@@ -31,6 +31,9 @@
 
 *Hinweis: Es kann ein paar Minuten dauern, bis deine Seite online ist.*
 
+Mein eigener Chatroom:
+ https://annettwenzel.github.io/kic_chatroom.github.io/
+
 
 
 
